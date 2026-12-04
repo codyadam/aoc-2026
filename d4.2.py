@@ -26,6 +26,7 @@ def can_fold(line, length):
             return False
     return True
 
+# part 1 
 
 s = 0
 for line in IN:
