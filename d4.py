@@ -1,4 +1,3 @@
-from itertools import combinations_with_replacement
 from itertools import product
 IN = open('in.txt', 'r').read().splitlines()
 
