@@ -1,5 +1,5 @@
 import re
-from sympy import Eq, diff, integrate, solve, symbols
+from sympy import Eq, solve, symbols
 
 IN = open("in.txt", "r").read().splitlines()
 
